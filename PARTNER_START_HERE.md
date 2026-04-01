@@ -20,6 +20,17 @@ Welcome. This repository snapshot is provided under your **NDA** with TFives. Us
 - Tracked source code and documentation from the PromoCX repository **as of the snapshot commit**.
 - **Excluded by Git (not in this archive):** local `.env` files, `database/rds-credentials.env`, `node_modules/`, build outputs, and other ignored paths. Use **`.env.example`** as the reference for variable names only.
 
+## Access to this repository alone is not sufficient
+
+**Read-only access to this codebase (or a snapshot ZIP) does not, by itself, satisfy everything you need for Pilot Task 1.** You must also receive from TFives, **separately**:
+
+- The **issued Pilot Task 1 brief** (deliverables and evaluation criteria)
+- **Cover note** with **Slot A** (confirmed production authentication) and **Slot B** (RDS Proxy vs direct RDS endpoint)
+- **Anonymised RDS schema export** (for tenancy / table-level analysis)
+- **Current-state AWS architecture** diagram (as deployed)
+
+If any of the above is missing, request it before you finalise connection pooling, auth middleware, and tenancy hardening designs.
+
 ## Production facts
 
 Do **not** infer production authentication or database connectivity from the repo alone. TFives provides a **cover note** with confirmed **Slot A** (auth) and **Slot B** (RDS Proxy vs direct RDS), plus an **anonymised schema export** and **current architecture diagram** — design against those together with this code.

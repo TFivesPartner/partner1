@@ -2,6 +2,8 @@
 
 This document describes how to **produce** and **distribute** isolated PromoCX source snapshots for Pilot Task 1 vendors, without giving vendors write access to the main `PromoCX` repository.
 
+**Important:** Granting access to the snapshot/repo is **not** a complete pilot handoff. Each vendor must still receive the **brief PDF**, **cover note (Slots A/B)**, **schema export**, and **architecture diagram** (see `PARTNER_START_HERE.md`).
+
 ## Design goals
 
 1. **One private snapshot per vendor** (or per wave), so access can be granted and revoked independently.
