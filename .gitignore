@@ -1,0 +1,2 @@
+# Snapshot ZIPs exceed GitHub's 100 MB per-file limit; distribute via Releases or secure transfer.
+*.zip

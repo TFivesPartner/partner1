@@ -1,3 +1,2 @@
-# Generated ZIPs and manifest copies — not committed
-*
-!.gitignore
+# Large snapshot archives — not committed (GitHub file limit; use Releases or secure transfer)
+*.zip

@@ -1,0 +1,14 @@
+PromoCX vendor pilot source snapshot
+Generated (UTC): 20260401T0641Z
+Git ref requested: HEAD
+Resolved commit: 5892fdb8e9a74f10c4a13b2c3981bbff1d231b98
+Short SHA: 5892fdb
+
+This archive contains only files tracked by Git at the above commit.
+Secrets listed in .gitignore (e.g. .env, database/rds-credentials.env) are not included.
+
+Vendors should read:
+  vendor-pilot-package/PARTNER_START_HERE.md
+  vendor-pilot-package/PARTNER_READING_LIST.md
+
+TFives provides separately: Pilot brief, cover note (Slots A/B), schema export, architecture diagram.
